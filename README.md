@@ -41,5 +41,6 @@ I'm Zafar Imam, a Computer Science student who enjoys turning challenging proble
       • Artificial Intelligence
       • Machine Learning
 ### C++ • Java • Python • SQL • HTML • CSS • JavaScript • React • Spring Boot • MySQL • Oracle Database • MongoDB • Git • GitHub • VS Code
+### LinkedIn:- https://www.linkedin.com/in/jafar-imam01/
 ## Thanks for visiting my profile! 👋
 I'm always learning, building, and improving. Feel free to explore my repositories, and if you find something interesting, don't hesitate to connect or share your feedback.
